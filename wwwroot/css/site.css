@@ -1,0 +1,66 @@
+
+html {
+    font-size: 14px;
+}
+
+@media (min-width: 768px) {
+    html {
+        font-size: 16px;
+    }
+}
+
+.index-head {
+    color: black;
+    text-align: center;
+    margin-top: 2rem;
+    font-family: Arial, sans-serif;
+}
+
+.about-info {
+    background: lightblue;
+    border-left: 4px solid blue;
+    padding: 4rem;
+    margin: 1rem;
+    border-radius: 8px;
+}
+
+.contact-info {
+    background: #eefc70;
+    padding: 4rem;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.contact-buttons {
+    display: flex;
+    gap: 10px;
+    flex-direction: column;
+    margin-top:2rem;
+    align-items:center;
+}
+
+.btn-telegram {
+    background: #0088cc;
+    color: white;
+    padding: 12px 24px;
+    text-decoration: none;
+    border-radius: 8px;
+    text-align: center;
+    font-weight: bold;
+    width: 90%;
+    max-width:300px;
+    font-size: 1.1rem;
+}
+
+.btn-phone {
+    background: #28a745;
+    color: white;
+    padding: 12px 24px;
+    text-decoration: none;
+    border-radius: 8px;
+    text-align: center;
+    font-weight: bold;
+    width: 90%;
+    max-width: 300px;
+    font-size: 1.1rem;
+}

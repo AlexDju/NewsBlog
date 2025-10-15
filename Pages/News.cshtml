@@ -1,0 +1,11 @@
+﻿@page "/news/{id:int}"
+@model NewsBlog.Pages.NewsModel
+@{
+    ViewData["Title"] = "Статья";
+}
+
+<div class="container">
+    <h1>Статья @Model.Articleid</h1>
+    <p>Это заглушка статьи с ID: @Model.Articleid</p>
+    <p>Здесь будет содержимое статьи...</p>
+</div>

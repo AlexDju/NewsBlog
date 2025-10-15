@@ -1,0 +1,41 @@
+﻿@page
+@model NewsBlog.Pages.FeedbackModel
+@{
+    ViewData["Title"] = "Обратная связь";
+}
+
+<div class="container">
+    <h1>Обратная связь</h1>
+
+    @if (Model.ShowSuccessMessage)
+    {
+        <div class="alert alert-success">
+            <h4>Спасибо за ваше сообщение!</h4>
+            <p><strong>Имя:</strong> @Model.Name</p>
+            <p><strong>Email:</strong> @Model.Email</p>
+            <p><strong>Сообщение:</strong> @Model.Message</p>
+        </div>
+    }
+
+    <form method="post">
+        <div class="form-group">
+            <label for="name">Имя:</label>
+            <input type="text" class="form-control" id="name" name="Name" value="@Model.Name" >
+            <span class="text-danger">@Model.NameError</span>
+        </div>
+
+        <div class="form-group">
+            <label for="email">Email:</label>
+            <input type="email" class="form-control" id="email" name="Email" value="@Model.Email" >
+            <span class="text-danger">@Model.EmailError</span>
+        </div>
+
+        <div class="form-group">
+            <label for="message">Сообщение:</label>
+            <textarea class="form-control" id="message" name="Message" rows="5" >@Model.Message</textarea>
+            <span class="text-danger">@Model.MessageError</span>
+        </div>
+
+        <button type="submit" class="btn btn-primary">Отправить</button>
+    </form>
+</div>
